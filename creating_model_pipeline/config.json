@@ -1,0 +1,62 @@
+{
+  "input_csv": "data/weather_df_twente.csv",
+  "output_dir": "temp_models/",
+  "log_dir": "logs/",
+  "target": "brand",
+  "station_nr": 290,
+  "brand_weight": 2.0,
+  "non_brand_weight": 1.0,
+  "features": ["vocht_gem_som_3", "vocht_min", "HDWI_gust", "temp_max", "neerslag_som_7"],
+  "use_smote": true,
+  "smote_k_neighbors": 5,
+  "split_method": "year",
+  "random_state": 42,
+  "test_size": 0.2,
+  "run_models": {
+    "xgboost": true,
+    "random_forest": true,
+    "svm": false,
+    "lightgbm": false,
+    "logistic_regression": true,
+    "catboost": true
+  },
+  "lgbm_params": {
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "xgb_params": {
+    "learning_rate": 0.01,
+    "max_depth": 3,
+    "n_estimators": 300
+  },
+  "rf_params": {
+    "class_weight": "balanced",
+    "max_depth": 10,
+    "min_samples_leaf": 3,
+    "min_samples_split": 6,
+    "n_estimators": 100
+  },
+  "svm_params": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "gamma": "auto",
+    "kernel": "rbf"
+  },
+  "logreg_params": {
+    "C": 0.001,
+    "max_iter": 100,
+    "penalty": "l2",
+    "solver": "liblinear"
+  },
+  "catboost_params": {
+    "border_count": 256,
+    "max_depth": 8,
+    "iterations": 200,
+    "l2_leaf_reg": 3,
+    "learning_rate": 0.05
+  }
+}

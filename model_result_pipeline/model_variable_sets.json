@@ -1,0 +1,164 @@
+{
+  "variable_sets": [
+    {
+      "set_id": 1.1,
+      "variables": ["temp_gem", "vocht_gem", "wind_max", "neerslag_som", "HDWI"]
+    },
+    {
+      "set_id": 1.2,
+      "variables": ["temp_gem_som_3", "vocht_gem_som_3", "wind_gem", "neerslag_som_3", "HDWI_gust"]
+    },
+    {
+      "set_id": 1.3,
+      "variables": ["temp_min", "vocht_min", "wind_max", "neerslag_som_7", "HDWI"]
+    },
+    {
+      "set_id": 1.4,
+      "variables": ["temp_max", "vocht_max", "wind_gem", "neerslag_som", "neerslag_som_3"]
+    },
+    {
+      "set_id": 1.5,
+      "variables": ["temp_gem", "vocht_gem_som_7", "wind_max", "neerslag_som_7", "HDWI_gust"]
+    },
+    {
+      "set_id": 1.6,
+      "variables": ["temp_gem_som_7", "vocht_min", "wind_max", "neerslag_som", "HDWI"]
+    },
+    {
+      "set_id": 1.7,
+      "variables": ["temp_max", "vocht_gem", "wind_gem", "neerslag_som_3", "HDWI"]
+    },
+    {
+      "set_id": 1.8,
+      "variables": ["temp_min", "vocht_gem_som_3", "wind_max", "neerslag_som_7", "HDWI"]
+    },
+    {
+      "set_id": 1.9,
+      "variables": ["temp_gem", "vocht_max", "wind_gem", "neerslag_som", "neerslag_som_3"]
+    },
+    {
+      "set_id": 2.0,
+      "variables": ["temp_gem_som_7", "vocht_gem", "wind_max", "neerslag_som_3", "HDWI_gust"]
+    },
+    {
+      "set_id": 2.1,
+      "variables": ["temp_gem_som_3", "vocht_max", "wind_max", "neerslag_som_7", "HDWI"]
+    },
+    {
+      "set_id": 2.2,
+      "variables": ["temp_max", "vocht_gem_som_3", "wind_gem", "neerslag_som_3", "HDWI"]
+    },
+    {
+      "set_id": 2.3,
+      "variables": ["temp_gem", "vocht_min", "wind_max", "neerslag_som", "HDWI_gust"]
+    },
+    {
+      "set_id": 2.4,
+      "variables": ["temp_min", "vocht_gem", "wind_gem", "neerslag_som_7", "HDWI"]
+    },
+    {
+      "set_id": 2.5,
+      "variables": ["temp_gem_som_7", "vocht_gem_som_7", "wind_max", "neerslag_som", "HDWI"]
+    },
+    {
+      "set_id": 2.6,
+      "variables": ["temp_gem_som_3", "vocht_gem", "wind_gem", "neerslag_som_7", "HDWI_gust"]
+    },
+    {
+      "set_id": 2.7,
+      "variables": ["temp_max", "vocht_gem_som_7", "wind_max", "neerslag_som_3", "HDWI"]
+    },
+    {
+      "set_id": 2.8,
+      "variables": ["temp_gem", "vocht_max", "wind_gem", "neerslag_som_7", "HDWI"]
+    },
+    {
+      "set_id": 2.9,
+      "variables": ["temp_min", "vocht_gem_som_3", "wind_max", "neerslag_som_3", "HDWI_gust"]
+    },
+    {
+      "set_id": 3.0,
+      "variables": ["temp_gem_som_7", "vocht_min", "wind_gem", "neerslag_som", "HDWI"]
+    },
+    {
+      "set_id": 3.1,
+      "variables": ["vocht_gem_som_3", "vocht_min", "HDWI_gust", "temp_max", "neerslag_som_7"]
+    },
+    {
+      "set_id": 3.2,
+      "variables": ["vocht_gem_som_7", "HDWI_gust", "temp_max", "neerslag_som_3", "temp_gem_som_7"]
+    },
+    {
+      "set_id": 3.3,
+      "variables": ["vocht_min", "HDWI", "temp_max", "neerslag_som_7", "temp_gem_som_7"]
+    },
+    {
+      "set_id": 3.4,
+      "variables": ["vocht_gem_som_3", "HDWI", "temp_gem_som_7", "neerslag_som_3", "neerslag_som_7"]
+    },
+    {
+      "set_id": 3.5,
+      "variables": ["vocht_gem", "HDWI_gust", "temp_max", "neerslag_som_7", "vocht_gem_som_3"]
+    },
+    {
+      "set_id": 3.6,
+      "variables": ["vocht_gem_som_7", "vocht_min", "HDWI", "temp_gem_som_7", "neerslag_som_7"]
+    },
+    {
+      "set_id": 3.7,
+      "variables": ["vocht_gem_som_3", "HDWI_gust", "temp_gem", "neerslag_som_3", "neerslag_som_7"]
+    },
+    {
+      "set_id": 3.8,
+      "variables": ["vocht_min", "HDWI_gust", "temp_gem_som_3", "neerslag_som_7", "vocht_gem"]
+    },
+    {
+      "set_id": 3.9,
+      "variables": ["vocht_gem_som_3", "vocht_gem_som_7", "HDWI", "temp_max", "neerslag_som_3"]
+    },
+    {
+      "set_id": 4.0,
+      "variables": ["vocht_min", "HDWI_gust", "temp_gem_som_7", "neerslag_som_7", "vocht_gem_som_3"]
+    },
+    {
+      "set_id": 4.1,
+      "variables": ["vocht_gem_som_3", "vocht_gem", "HDWI", "temp_gem_som_3", "neerslag_som_7"]
+    },
+    {
+      "set_id": 4.2,
+      "variables": ["vocht_min", "vocht_gem_som_7", "HDWI_gust", "neerslag_som_3", "temp_gem_som_3"]
+    },
+    {
+      "set_id": 4.3,
+      "variables": ["vocht_gem", "HDWI", "temp_max", "neerslag_som", "temp_gem_som_7"]
+    },
+    {
+      "set_id": 4.4,
+      "variables": ["vocht_gem_som_3", "HDWI_gust", "temp_gem_som_7", "neerslag_som", "vocht_min"]
+    },
+    {
+      "set_id": 4.5,
+      "variables": ["vocht_gem_som_7", "HDWI", "temp_gem", "neerslag_som_7", "vocht_gem_som_3"]
+    },
+    {
+      "set_id": 4.6,
+      "variables": ["vocht_min", "vocht_gem", "HDWI_gust", "neerslag_som_3", "temp_gem_som_7"]
+    },
+    {
+      "set_id": 4.7,
+      "variables": ["vocht_gem_som_3", "HDWI", "temp_min", "neerslag_som_7", "vocht_gem_som_7"]
+    },
+    {
+      "set_id": 4.8,
+      "variables": ["vocht_gem_som_7", "HDWI_gust", "vocht_gem", "neerslag_som", "temp_max"]
+    },
+    {
+      "set_id": 4.9,
+      "variables": ["vocht_min", "HDWI", "temp_gem_som_3", "neerslag_som_3", "vocht_gem_som_3"]
+    },
+    {
+      "set_id": 5.0,
+      "variables": ["vocht_gem", "HDWI_gust", "neerslag_som_7", "vocht_gem_som_7", "temp_gem_som_3"]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "input_csv": "C:\\Users\\gerritsk\\Documents\\CrisisBeheersing\\CB\\Natuurbrandmodel\\creating_model_pipeline\\data\\weather_df_twente.csv",
+  "output_dir": "logs",
+  "log_dir": "logs",
+  "random_state": 42,
+  "test_size": 0.2,
+  "parameter_tuning": true,
+  "tuning_params": {
+    "logistic_regression": {
+      "estimator": "LogisticRegression",
+      "params": {
+        "C": [0.001, 0.01, 0.1, 1, 10, 100],
+        "penalty": ["l1", "l2"],
+        "solver": ["liblinear"],
+        "max_iter": [100, 200, 300]
+      }
+    },
+    "random_forest": {
+      "estimator": "RandomForestClassifier",
+      "params": {
+        "n_estimators": [100, 200, 300],
+        "max_depth": [10, 15, 20],
+        "min_samples_split": [2, 3, 4, 5, 6],
+        "min_samples_leaf": [1, 2, 3],
+        "class_weight": ["balanced"]
+      }
+    },
+    "xgboost": {
+      "estimator": "XGBClassifier",
+      "params": {
+        "max_depth": [3, 4, 5],
+        "n_estimators": [100, 200, 300, 400],
+        "learning_rate": [0.1, 0.05, 0.01]
+      }
+    },
+    "catboost": {
+      "estimator": "CatBoostClassifier",
+      "params": {
+        "iterations": [200, 500, 1000],
+        "max_depth": [4, 6, 8],
+        "learning_rate": [0.01, 0.05, 0.1],
+        "l2_leaf_reg": [1, 3, 5],
+        "border_count": [32, 128, 256]
+      }
+    },
+    "svm": {
+      "estimator": "SVC",
+      "params": {
+        "C": [0.1, 1.0, 10.0],
+        "kernel": ["rbf", "linear"],
+        "gamma": ["scale", "auto"],
+        "class_weight": ["balanced"]
+      }
+    },
+    "lightgbm": {
+      "estimator": "LGBMClassifier",
+      "params": {
+        "n_estimators": [100, 200, 300],
+        "learning_rate": [0.1, 0.05, 0.01],
+        "num_leaves": [31, 50, 100],
+        "max_depth": [-1, 5, 10],
+        "class_weight": ["balanced"]
+      }
+    }
+  }
+}

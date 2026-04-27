@@ -1,0 +1,32 @@
+# Visual Studio files
+/.vs
+=======
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+**/.env
+
+# Claude Code
+.claude/
+CLAUDE.md
+settings.json
+
+# Data (not versioned)
+creating_model_pipeline/data/
+
+# Model training artifacts
+creating_model_pipeline/catboost_info/
+creating_model_pipeline/logs/
+
+# pycache files
+__pycache__/
+creating_model_pipeline/__pycache_/
+model_result_pipeline/__pycache__/
+
+# Temp files
+creating_model_pipeline/temp_models/
+
+# Cache files
+ model_result_pipeline/.cache.sqlite
